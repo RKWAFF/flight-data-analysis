@@ -1,7 +1,9 @@
 # Flight Bookings Analysis: Findings Report
 
-**Dataset:** 10,000 flight booking records, 2022–2026, across 16 US cities and 8 airlines (synthetic practice data)
-**Tools:** Excel Power Query (M) for the ETL pipeline; PivotTables and formula-based data quality checks for analysis
+**Dataset:** 10,000 flight booking records, 2022–2026, across 16 US cities and 8 airlines (synthetic practice data).
+
+**Tools:** Excel Power Query (M) for the ETL pipeline; PivotTables and formula-based data quality checks for analysis.
+
 **Author:** RK
 
 ## Summary
@@ -24,7 +26,7 @@ The consolidated dataset covers 10,000 bookings generating **$1.71B in revenue**
 
 ### 1. Bookings concentrate in the West and South
 
-The West (3,566 bookings) and South (3,557) together account for over 71% of all volume, and a similar share of revenue ($617M and $602M respectively). The East region, despite containing New York and Boston, contributes only 1,171 bookings and $201M in revenue, roughly a third of either leading region. At city level, volume is evenly spread within each region (each city holds 544–637 bookings), so the regional gap is driven by the *number* of cities per region rather than any standout hub: the South and West have six cities each in the dataset, the East only two. This is a composition effect, not a demand signal, and that distinction matters when interpreting the regional totals.
+The West (3,566 bookings) and South (3,557) together account for over 71% of all volume, and a similar share of revenue ($617M and $602M, respectively). The East region, despite containing New York and Boston, contributes only 1,171 bookings and $201M in revenue, roughly a third of either leading region. At city level, volume is evenly spread within each region (each city holds 544–637 bookings), so the regional gap is driven by the *number* of cities per region rather than any standout hub: the South and West have six cities each in the dataset, the East only two. This is a composition effect, not a demand signal, and that distinction matters when interpreting the regional totals.
 
 ### 2. Volume is flat across time, by construction
 
